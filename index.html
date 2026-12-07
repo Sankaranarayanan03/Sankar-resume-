@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sankara Narayanan S | Full Stack Developer &amp; AI/ML Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Sankara Narayanan S — B.Tech Information Technology student at SNS College of Engineering, aspiring Software Developer, Full Stack Developer, Python Developer, and AI/ML Enthusiast."
+    />
+    <meta
+      name="keywords"
+      content="Sankara Narayanan S, Full Stack Developer, Python Developer, AI ML Enthusiast, React, FastAPI, Scikit-learn, SNS College of Engineering, Portfolio"
+    />
+    <meta name="author" content="Sankara Narayanan S" />
+    <meta name="theme-color" content="#050816" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sankara Narayanan S | Software &amp; Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building digital experiences through code &amp; innovation. Explore full-stack and AI/ML projects by Sankara Narayanan S."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sn-portfolio-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+            root.classList.add('light');
+          } else {
+            root.classList.add('dark');
+            root.classList.remove('light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
